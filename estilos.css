@@ -57,10 +57,19 @@ h3{
 }
 p{
     font-size: var(--tamaño-18);
+    transition: 600ms ease;
 }
 .menu ul{
     list-style: none;
 }
+
+  li {
+  cursor: pointer;
+   transition: 600ms ease;
+}
+  .opcion p:hover,  li:hover{
+    color: var(--color-primario);
+  }
 /* 3. Componentes globales */
 .content{
     width: 100%;
